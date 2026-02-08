@@ -1,0 +1,34 @@
+{
+  "name": "zyn-scrape",
+  "version": "1.0.0",
+  "description": "Production-ready data pipeline for ZYN store locator with adaptive geo-sweep",
+  "type": "module",
+  "main": "dist/cli.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/runner.ts",
+    "init-grid": "tsx src/cli.ts init-grid",
+    "run-sweep": "tsx src/cli.ts run-sweep",
+    "export": "tsx src/cli.ts export",
+    "backfill-size-tiers": "tsx src/cli.ts backfill-size-tiers",
+    "start": "node dist/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": ["zyn", "scraper", "store-locator", "supabase"],
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "dotenv": "^16.4.5",
+    "undici": "^6.12.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "optionalDependencies": {
+    "playwright": "^1.49.0"
+  }
+}
